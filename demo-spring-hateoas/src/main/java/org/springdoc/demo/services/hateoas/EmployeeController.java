@@ -124,7 +124,7 @@ class EmployeeController {
 		employeeToUpdate.setId(id);
 		repository.save(employeeToUpdate);
 
-		Link newlyCreatedLink = linkTo(methodOn(EmployeeController.class).findOne(id)).withSelfRel();
+		Link newlyCreatedLink = linkTo(methodOn(EmployeeController.class).findOne(id-1)).withSelfRel();
 
 		return ResponseEntity.noContent().location(new URI(newlyCreatedLink.getHref())).build();
 

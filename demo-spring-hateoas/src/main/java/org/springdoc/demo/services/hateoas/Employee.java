@@ -53,17 +53,21 @@ class Employee {
 
 	private String role;
 
+	private String phone;
+
 	/**
 	 * Useful constructor when id is not yet known.
 	 *
 	 * @param firstName
 	 * @param lastName
 	 * @param role
+	 * @param phone
 	 */
-	Employee(String firstName, String lastName, String role) {
+	Employee(String firstName, String lastName, String role, String phone) {
 
 		this.firstName = firstName;
 		this.lastName = lastName;
 		this.role = role;
+		this.phone = phone;
 	}
 }
